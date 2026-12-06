@@ -1,0 +1,11 @@
+# local clones
+waydroid/
+waydroid-upstream-fix/
+# proprietary firmware and device secrets: never commit
+*.mbn
+*.mdt
+*.b[0-9][0-9]
+kmluks.bin
+*.key
+*.eml
+*.bak
